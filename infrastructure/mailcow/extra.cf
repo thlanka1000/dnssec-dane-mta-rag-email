@@ -1,0 +1,9 @@
+# Force DNSSEC validation and DANE enforcement
+smtp_dns_support_level = dnssec
+smtp_tls_security_level = dane
+smtp_tls_loglevel = 1
+
+# Protocol and Cipher Hardening
+smtp_tls_mandatory_protocols = >=TLSv1.2
+smtp_tls_protocols = >=TLSv1.2
+smtp_tls_mandatory_ciphers = high

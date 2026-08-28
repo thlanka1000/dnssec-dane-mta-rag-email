@@ -1,0 +1,14 @@
+[Unit]
+Description=TLS-RPT RFC 8460 Reporting Receiver Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt
+ExecStart=/usr/bin/python3 /opt/tls_receiver.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
